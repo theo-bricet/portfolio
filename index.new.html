@@ -1,0 +1,1008 @@
+<!DOCTYPE html>
+<html lang="fr" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Théo Bricet – Étudiant BTS SIO SISR</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+<!-- Open Graph / partage réseaux sociaux -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://theo-bricet.github.io/portfolio/">
+<link rel="canonical" href="https://theo-bricet.github.io/portfolio/">
+<meta property="og:site_name" content="Portfolio Théo Bricet">
+<meta property="og:title" content="Théo Bricet — Étudiant BTS SIO SISR">
+<meta property="og:description" content="Portfolio de Théo Bricet, étudiant en BTS SIO option SISR : systèmes, réseaux, cybersécurité et projets d'infrastructure. En alternance chez JCDecaux France — Technicien de proximité.">
+<meta property="og:image" content="og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="fr_FR">
+
+<!-- Twitter / X card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Théo Bricet — Étudiant BTS SIO SISR">
+<meta name="twitter:description" content="Portfolio de Théo Bricet, étudiant en BTS SIO option SISR : systèmes, réseaux, cybersécurité et projets d'infrastructure.">
+<meta name="twitter:image" content="og-image.png">
+
+<meta name="description" content="Portfolio de Théo Bricet, étudiant en BTS SIO option SISR : systèmes, réseaux, cybersécurité et projets d'infrastructure. En alternance chez JCDecaux France — Technicien de proximité.">
+<meta name="theme-color" content="#060a13">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script>
+// Thème appliqué avant l'affichage pour éviter un flash : choix mémorisé, sinon préférence du système
+(function(){var d=document.documentElement,t;d.classList.remove('no-js');
+try{t=localStorage.getItem('theme')}catch(e){}
+if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';
+d.setAttribute('data-theme',t)})();
+</script>
+</head>
+<body>
+
+<div class="bg-fx" aria-hidden="true"><canvas id="bgNet"></canvas><span></span><span></span><span></span></div>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<!-- ================= NAVIGATION ================= -->
+<header class="nav" id="nav">
+  <nav class="wrap nav-in" aria-label="Navigation principale">
+    <a href="#accueil" class="brand"><img src="assets/favicon.svg" alt="">Théo Bricet<small>~/sisr</small></a>
+    <div class="nav-links">
+      <a href="#a-propos">À propos</a>
+      <a href="#parcours">Parcours</a>
+      <a href="#bts-sio">BTS SIO</a>
+      <a href="#projets">Projets</a>
+      <a href="#stage">Stage</a>
+      <a href="#certifications">Certifs &amp; Épreuves</a>
+      <a href="#veille">Veille</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Passer en mode clair" title="Changer de thème">
+        <span class="i-sun"><i data-lucide="sun"></i></span><span class="i-moon"><i data-lucide="moon"></i></span>
+      </button>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="mobile" aria-label="Ouvrir le menu"><i data-lucide="menu"></i></button>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mobile">
+    <a href="#a-propos"><i data-lucide="user"></i>À propos</a>
+    <a href="#parcours"><i data-lucide="route"></i>Parcours</a>
+    <a href="#bts-sio"><i data-lucide="graduation-cap"></i>BTS SIO</a>
+    <a href="#projets"><i data-lucide="layers"></i>Projets</a>
+    <a href="#stage"><i data-lucide="briefcase"></i>Stage</a>
+    <a href="#certifications"><i data-lucide="award"></i>Certifs &amp; Épreuves</a>
+    <a href="#veille"><i data-lucide="radar"></i>Veille</a>
+    <a href="#contact"><i data-lucide="mail"></i>Contact</a>
+  </div>
+</header>
+
+<main>
+
+<!-- ================= ACCUEIL ================= -->
+<section id="accueil" class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="status reveal"><span class="pulse"></span>En alternance chez JCDecaux France — Technicien de proximité</span>
+      <h1 class="reveal">Théo <span class="grad">Bricet</span></h1>
+      <p class="role reveal" aria-label="Étudiant BTS SIO option SISR"><span id="typed">Étudiant BTS SIO · option SISR</span><span class="caret" aria-hidden="true"></span></p>
+      <p class="intro reveal">Bonjour, je m'appelle Théo, étudiant en BTS SIO. Passionné par les technologies du numérique et le développement de solutions informatiques, je place l'esprit d'équipe au cœur de ma démarche. Mon expérience de coach de football m'a appris à fédérer un groupe et à cultiver la cohésion : des valeurs essentielles pour mener à bien des projets informatiques collaboratifs. Ce portfolio présente mes compétences techniques ainsi que mes réalisations en entreprise et en formation.</p>
+      <div class="cta reveal">
+        <a href="#projets" class="btn btn-primary">Voir mes projets <i data-lucide="arrow-right"></i></a>
+        <a href="#contact" class="btn btn-ghost"><i data-lucide="mail"></i>Me contacter</a>
+      </div>
+      <div class="stats reveal">
+        <div class="stat"><b data-count="4">4</b><span>ateliers pro BIOPIC</span></div>
+        <div class="stat"><b data-count="2">2</b><span>TP Proxmox VE</span></div>
+        <div class="stat"><b data-count="3">3</b><span>missions en entreprise</span></div>
+        <div class="stat"><b data-count="2">2</b><span>certifications</span></div>
+      </div>
+    </div>
+
+    <div class="term reveal" role="img" aria-label="Fiche profil : technicien systèmes et réseaux en alternance, Hauts-de-Seine, permis B">
+      <div class="term-bar"><i></i><i></i><i></i><span>theo@srv-portfolio: ~</span></div>
+      <div class="term-body" aria-hidden="true">
+        <div><span class="p">theo@srv</span>:<span class="k">~</span>$ whoami</div>
+        <div>Théo Bricet <span class="m"># BTS SIO · SISR</span></div>
+        <div class="mt-1"><span class="p">theo@srv</span>:<span class="k">~</span>$ cat disponibilite.conf</div>
+        <div><span class="k">poste</span>    = <span class="s">"Technicien de proximité"</span></div>
+        <div><span class="k">contrat</span>  = <span class="s">"En alternance chez JCDecaux France"</span></div>
+        <div><span class="k">rythme</span>   = <span class="s">"1 sem. école / 1 sem. entreprise"</span></div>
+        <div><span class="k">zone</span>     = <span class="s">"Hauts-de-Seine"</span></div>
+        <div><span class="k">permis</span>   = <span class="s">"B"</span></div>
+        <div class="mt-1"><span class="p">theo@srv</span>:<span class="k">~</span>$ systemctl status motivation</div>
+        <div><span class="on">●</span> motivation.service — <span class="on">active (running)</span></div>
+        <div><span class="p">theo@srv</span>:<span class="k">~</span>$ <span class="caret" style="display:inline-block;width:.55em;height:1em;background:#cbd5e1;vertical-align:-.1em;animation:blink 1s steps(1) infinite"></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= À PROPOS ================= -->
+<section id="a-propos">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">01 · à propos</span>
+      <h2 class="sec-title">Ce qui me <em>motive</em></h2>
+    </div>
+    <div class="card glow reveal" style="padding:clamp(32px,5vw,56px) 24px">
+      <p class="quote">Garantir la continuité de service, la sécurité des réseaux et la cohésion des équipes.</p>
+    </div>
+    <div class="grid g3 mt-3">
+      <div class="card hover reveal">
+        <div class="ico"><i data-lucide="calendar-check"></i></div>
+        <h3 class="mt-3">Disponibilité</h3>
+        <p class="mt-1">Technicien Systèmes &amp; Réseaux — Permis B</p>
+      </div>
+      <div class="card hover reveal">
+        <div class="ico green"><i data-lucide="target"></i></div>
+        <h3 class="mt-3">Mon objectif</h3>
+        <p class="mt-1">Évoluer vers un poste d'Administrateur Systèmes, Réseaux et Sécurité.</p>
+      </div>
+      <div class="card hover reveal">
+        <div class="ico warm"><i data-lucide="sparkles"></i></div>
+        <h3 class="mt-3">Ce qui m'attire</h3>
+        <p class="mt-1">La virtualisation, la cybersécurité, la résilience des infrastructures et la résolution de pannes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PARCOURS ================= -->
+<section id="parcours">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">02 · parcours</span>
+      <h2 class="sec-title">Mon <em>parcours</em></h2>
+    </div>
+
+    <div class="timeline">
+      <!-- École : IPSSI -->
+      <article class="tl-item reveal">
+        <div class="card glow tl-card">
+          <div>
+            <div class="row">
+              <div class="logo-tile"><img src="assets/logos/ipssi.png" alt="Logo IPSSI"></div>
+              <span class="chip c"><i data-lucide="graduation-cap" style="width:14px;height:14px"></i>Mon école</span>
+            </div>
+            <h3 class="mt-3" style="font-size:1.5rem">IPSSI Paris — Grande École d'Informatique, Cybersécurité &amp; IA</h3>
+            <p class="date mt-2"><i data-lucide="landmark"></i>Établissement fondé en 1998</p>
+          </div>
+          <div class="grid g3">
+            <div class="card flat"><h4>Diplôme préparé</h4><p class="mt-1 small">BTS Services Informatiques aux Organisations (BTS SIO), option SISR : Solutions d'Infrastructure, Systèmes et Réseaux.</p></div>
+            <div class="card flat"><h4>Pédagogie &amp; méthode</h4><p class="mt-1 small"><strong>60&nbsp;% de pratique</strong> et de projets concrets : ateliers réseaux, virtualisation, cybersécurité, serveurs Windows et Linux.</p></div>
+            <div class="card flat"><h4>Rythme &amp; format</h4><p class="mt-1 small">Des apports théoriques fondamentaux combinés à une immersion professionnelle (stage / alternance).</p></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Alternance JCDecaux France -->
+      <article class="tl-item g reveal">
+        <div class="card glow tl-card">
+          <div>
+            <div class="row">
+              <div class="logo-tile"><i data-lucide="building-2" style="width:28px;height:28px"></i></div>
+              <span class="chip g"><i data-lucide="briefcase" style="width:14px;height:14px"></i>Expérience pro · Alternance</span>
+            </div>
+            <h3 class="mt-3" style="font-size:1.5rem">Technicien de proximité (Alternance)</h3>
+            <p class="mt-1">JCDecaux France</p>
+            <p class="date mt-2"><i data-lucide="map-pin"></i>Plaisir (78) &amp; Neuilly-sur-Seine (92) · Depuis novembre 2026 — En cours</p>
+          </div>
+          <div class="grid">
+            <div class="card flat"><div class="ico" style="width:38px;height:38px;border-radius:11px"><i data-lucide="building-2"></i></div><h4 class="mt-2">Support de proximité</h4><p class="mt-1 small">Intégration à l'équipe support de proximité : découverte de l'infrastructure et des outils de gestion des incidents, et accompagnement des utilisateurs sur site.</p></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Stage DEAL & DMSOI -->
+      <article class="tl-item g reveal">
+        <div class="card glow tl-card">
+          <div>
+            <div class="row">
+              <div class="logo-tile"><img src="assets/logos/prefet.png" alt="Logo République française"></div>
+              <span class="chip g"><i data-lucide="briefcase" style="width:14px;height:14px"></i>Expérience pro · Stage</span>
+            </div>
+            <h3 class="mt-3" style="font-size:1.5rem">Technicien Systèmes et Réseaux</h3>
+            <p class="mt-1">DEAL &amp; DMSOI (Directions de l'État)</p>
+            <p class="date mt-2"><i data-lucide="map-pin"></i>La Réunion · Avril 2026 – Juin 2026</p>
+          </div>
+          <div class="grid g3">
+            <div class="card flat"><div class="ico green" style="width:38px;height:38px;border-radius:11px"><i data-lucide="hard-drive"></i></div><h4 class="mt-2">Sauvegarde &amp; Résilience</h4><p class="mt-1 small">Plan de résilience global, automatisation des sauvegardes chiffrées NAS Synology vers stockage S3 (DNUM) via le réseau RIE.</p></div>
+            <div class="card flat"><div class="ico" style="width:38px;height:38px;border-radius:11px"><i data-lucide="server"></i></div><h4 class="mt-2">Virtualisation &amp; Réplication</h4><p class="mt-1 small">Réplication de VM critiques (Fichiers, GRR, Géomatique) sur hyperviseurs VMware ESXi.</p></div>
+            <div class="card flat"><div class="ico violet" style="width:38px;height:38px;border-radius:11px"><i data-lucide="shield-check"></i></div><h4 class="mt-2">Sécurité Réseau &amp; Maquetting</h4><p class="mt-1 small">Cartographie LAN/WAN, VLANs, pare-feu Fortigate, switchs Cisco et bulle de test isolée (DHCP, Windows Server).</p></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- OpenClassrooms + Coach -->
+      <div class="tl-item w reveal">
+        <div class="grid g2">
+          <article class="card hover">
+            <div class="row">
+              <div class="logo-tile"><img src="assets/logos/openclassrooms.jpg" alt="Logo OpenClassrooms"></div>
+              <span class="chip w">Auto-formation &amp; curiosité IT</span>
+            </div>
+            <h3 class="mt-3">Formations complémentaires &amp; autodidacte (OpenClassrooms)</h3>
+            <ul class="ticks mt-2">
+              <li>Concevez votre réseau TCP/IP</li>
+              <li>Découvrez le monde des Systèmes d'Information</li>
+              <li>Gérez votre projet avec une équipe Scrum</li>
+              <li>Utilisez ChatGPT pour améliorer votre productivité</li>
+            </ul>
+          </article>
+          <article class="card hover">
+            <div class="row">
+              <div class="logo-tile"><img src="assets/logos/club.svg" alt="Écusson ACBB Football"></div>
+              <span class="chip w">Leadership &amp; soft skills</span>
+            </div>
+            <h3 class="mt-3">Coach / Entraîneur de Football</h3>
+            <p class="mt-2">Gestion d'équipe, création de cohésion de groupe, pédagogie et rigueur. Une expérience managériale valorisante et transférable à la gestion de projets IT.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= BTS SIO ================= -->
+<section id="bts-sio">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">03 · formation</span>
+      <h2 class="sec-title">Le <em>BTS SIO</em> et ses épreuves</h2>
+    </div>
+    <div class="grid g2">
+      <div class="card hover reveal">
+        <div class="row"><div class="ico"><i data-lucide="book-open"></i></div><h3>Le BTS SIO</h3></div>
+        <p class="mt-3">Le BTS Services Informatiques aux Organisations se prépare en deux ans. Il forme des techniciens supérieurs qui gèrent, font évoluer et sécurisent le système d'information d'une organisation. Deux options : SLAM (développement) et SISR.</p>
+      </div>
+      <div class="card glow reveal">
+        <div class="row"><div class="ico green"><i data-lucide="network"></i></div><h3>L'option SISR</h3></div>
+        <p class="mt-3">Solutions d'Infrastructure, Systèmes et Réseaux : installer et administrer serveurs, réseaux et services, garantir leur disponibilité et protéger données et accès.</p>
+      </div>
+    </div>
+    <div class="grid g3 mt-3">
+      <article class="card hover exam reveal"><span class="num">E5</span><span class="eyebrow">Bloc 1</span><h3>Support et mise à disposition de services</h3><p>Oral de 40 min sur portfolio : projets, stages et preuves du référentiel SISR.</p></article>
+      <article class="card hover exam reveal"><span class="num">E6</span><span class="eyebrow">Bloc 2</span><h3>Administration des systèmes et réseaux</h3><p>Oral de 40 min et pratique de 1 h 30 : réalisation technique en situation.</p></article>
+      <article class="card hover exam reveal"><span class="num">E7</span><span class="eyebrow">Bloc 3</span><h3>Cybersécurité des services informatiques</h3><p>Écrit de 4 h : composition écrite sur la sécurisation d'un système d'information.</p></article>
+    </div>
+
+    <!-- Compétences -->
+    <div class="sub-head reveal" id="competences">
+      <span class="kicker">compétences</span>
+      <h3>Ma boîte à outils SISR</h3>
+      <p>La boîte à outils construite au fil de mes projets scolaires et de mon stage en administration systèmes et réseaux, organisée en quatre domaines.</p>
+    </div>
+    <div class="grid g2">
+      <article class="card hover reveal">
+        <div class="row"><div class="ico"><i data-lucide="server"></i></div><div><h3>Systèmes &amp; Virtualisation</h3><p class="small">Systèmes, hyperviseurs et services d'annuaire</p></div></div>
+        <div class="mt-4">
+          <div class="skill-group"><p>Systèmes d'exploitation</p><div class="chips">
+            <span class="tool"><span class="bi bi-windows"></span>Windows Server</span>
+            <span class="tool"><span class="bi bi-windows"></span>Windows 10/11</span>
+            <span class="tool"><span class="bi bi-debian"></span>Linux (Debian, Lubuntu)</span>
+          </div></div>
+          <div class="skill-group"><p>Virtualisation</p><div class="chips">
+            <span class="tool"><span class="bi bi-vmware"></span>VMware ESXi</span>
+            <span class="tool"><span class="bi bi-virtualbox"></span>Oracle VirtualBox</span>
+            <span class="tool"><span class="bi bi-proxmox"></span>Proxmox VE</span>
+          </div></div>
+          <div class="skill-group"><p>Services d'infrastructure</p><div class="chips">
+            <span class="tool"><i data-lucide="users"></i>Active Directory (AD DS)</span>
+            <span class="tool"><i data-lucide="globe"></i>DNS</span>
+            <span class="tool"><i data-lucide="router"></i>DHCP</span>
+          </div></div>
+        </div>
+      </article>
+      <article class="card hover reveal">
+        <div class="row"><div class="ico violet"><i data-lucide="shield-check"></i></div><div><h3>Réseaux &amp; Sécurité</h3><p class="small">Commutation, routage et filtrage</p></div></div>
+        <div class="mt-4">
+          <div class="skill-group"><p>Équipements &amp; simulation Cisco</p><div class="chips">
+            <span class="tool v"><span class="bi bi-cisco"></span>Cisco · Switchs</span>
+            <span class="tool v"><span class="bi bi-cisco"></span>Cisco · Routeurs</span>
+            <span class="tool v"><span class="bi bi-cisco"></span>Cisco Packet Tracer</span>
+          </div></div>
+          <div class="skill-group"><p>Protocoles &amp; segmentation</p><div class="chips">
+            <span class="tool v"><i data-lucide="waypoints"></i>TCP/IP</span>
+            <span class="tool v"><i data-lucide="split"></i>VLANs</span>
+            <span class="tool v"><i data-lucide="route"></i>Routage inter-VLAN</span>
+            <span class="tool v"><i data-lucide="lock"></i>VPN</span>
+            <span class="tool v"><i data-lucide="network"></i>LAN / WAN</span>
+          </div></div>
+          <div class="skill-group"><p>Sécurité</p><div class="chips">
+            <span class="tool v"><span class="bi bi-fortinet"></span>Pare-feu Fortigate</span>
+            <span class="tool v"><span class="bi bi-pfsense"></span>pfSense</span>
+          </div></div>
+        </div>
+      </article>
+      <article class="card hover reveal">
+        <div class="row"><div class="ico green"><i data-lucide="cloud"></i></div><div><h3>Sauvegarde, Cloud &amp; Stockage</h3><p class="small">Protection et continuité des données</p></div></div>
+        <div class="mt-4">
+          <div class="skill-group"><p>Stockage &amp; sauvegarde</p><div class="chips">
+            <span class="tool g"><span class="bi bi-synology"></span>NAS Synology</span>
+            <span class="tool g"><i data-lucide="cloud-upload"></i>Stockage S3 (API)</span>
+            <span class="tool g"><i data-lucide="lock-keyhole"></i>Sauvegardes chiffrées</span>
+          </div></div>
+          <div class="skill-group"><p>Continuité de service</p><div class="chips">
+            <span class="tool g"><i data-lucide="copy"></i>Réplication de VM</span>
+            <span class="tool g"><i data-lucide="life-buoy"></i>Stratégies de résilience</span>
+            <span class="tool g"><i data-lucide="file-lock"></i>Certification CNIL</span>
+            <span class="tool g"><i data-lucide="shield"></i>MOOC ANSSI</span>
+          </div></div>
+        </div>
+      </article>
+      <article class="card hover reveal">
+        <div class="row"><div class="ico warm"><i data-lucide="clipboard-list"></i></div><div><h3>Outils de Gestion &amp; Support</h3><p class="small">Support utilisateurs, projet et versionnage</p></div></div>
+        <div class="mt-4">
+          <div class="skill-group"><p>Support &amp; ticketing</p><div class="chips">
+            <span class="tool w"><i data-lucide="ticket"></i>GLPI (ticketing, inventaire)</span>
+          </div></div>
+          <div class="skill-group"><p>Gestion de projet &amp; collaboration</p><div class="chips">
+            <span class="tool w"><span class="bi bi-jira"></span>JIRA</span>
+            <span class="tool w"><i data-lucide="message-square"></i>Microsoft Teams</span>
+            <span class="tool w"><i data-lucide="kanban"></i>Méthodes Agiles</span>
+            <span class="tool w"><i data-lucide="languages"></i>Anglais</span>
+          </div></div>
+          <div class="skill-group"><p>Versionnage de code</p><div class="chips">
+            <span class="tool w"><span class="bi bi-git"></span>Git</span>
+            <span class="tool w"><span class="bi bi-github"></span>GitHub</span>
+          </div></div>
+        </div>
+      </article>
+    </div>
+
+    <!-- Pavé coach -->
+    <div id="coach" class="card glow feature mt-3 reveal">
+      <div class="split" style="gap:clamp(20px,4vw,48px)">
+        <div>
+          <span class="eyebrow">Compétences transversales · ACBB, 2022 – 2023</span>
+          <h3 style="font-size:clamp(1.6rem,3.4vw,2.4rem);line-height:1.15">Entraîneur de football : diriger un groupe sous pression</h3>
+          <p class="mt-3">Ce que j'y ai appris sert directement en infrastructure : rester lucide en cas d'incident, répartir les rôles et communiquer clairement.</p>
+        </div>
+        <div class="grid g2">
+          <div class="card flat"><div class="row" style="gap:10px"><i data-lucide="flag" style="width:18px;color:var(--warm)"></i><h4>Leadership</h4></div><p class="mt-1 small">Décider en match, assumer ses choix et donner l'exemple.</p></div>
+          <div class="card flat"><div class="row" style="gap:10px"><i data-lucide="users" style="width:18px;color:var(--cyan)"></i><h4>Gestion d'équipe</h4></div><p class="mt-1 small">Encadrer un collectif de jeunes en compétition, avec pédagogie.</p></div>
+          <div class="card flat"><div class="row" style="gap:10px"><i data-lucide="handshake" style="width:18px;color:var(--green)"></i><h4>Cohésion</h4></div><p class="mt-1 small">Bâtir une dynamique collective et un esprit de solidarité.</p></div>
+          <div class="card flat"><div class="row" style="gap:10px"><i data-lucide="megaphone" style="width:18px;color:var(--violet)"></i><h4>Communication positive</h4></div><p class="mt-1 small">Motiver, corriger sans braquer, garder le groupe soudé.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROJETS ================= -->
+<section id="projets">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">04 · projets</span>
+      <h2 class="sec-title">Projets &amp; <em>ateliers</em> professionnels</h2>
+      <p class="lead">Mon projet principal de première année, BIOPIC, regroupe l'ensemble des compétences SISR. Je le présente ici à travers quatre ateliers professionnels, suivis du TP Proxmox VE et des compétences clés de mon stage.</p>
+    </div>
+
+    <!-- BIOPIC -->
+    <article class="card glow feature reveal">
+      <div class="feature-head">
+        <div>
+          <span class="eyebrow">Projet global · Atelier de Personnalisation · IPSSI</span>
+          <h3>BIOPIC — Infrastructure réseau &amp; système / GLPI</h3>
+        </div>
+        <div class="ico big"><i data-lucide="flask-conical"></i></div>
+      </div>
+      <div class="chips mt-3">
+        <span class="chip c">Windows Server</span><span class="chip c">Active Directory</span><span class="chip c">VMware ESXi</span><span class="chip c">Cisco</span><span class="chip c">Fortigate</span><span class="chip c">GLPI</span><span class="chip c">OCS Inventory</span>
+      </div>
+
+      <div class="steps">
+        <div class="step"><h4>Contexte</h4><p>Concevoir et déployer l'infrastructure informatique complète d'un laboratoire pharmaceutique fictif, BIOPIC.</p></div>
+        <div class="step"><h4>Objectifs</h4><ul class="dots">
+          <li>Concevoir et déployer l'infrastructure informatique complète du laboratoire</li>
+          <li>Segmenter et sécuriser le réseau par VLANs (Administration, Production, R&amp;D, Serveurs)</li>
+          <li>Mettre en place la gestion de parc, le suivi des tickets et l'inventaire automatisé via GLPI</li>
+        </ul></div>
+        <div class="step"><h4>Environnement</h4><p>Windows Server (Active Directory, DNS, DHCP), VMware ESXi, switchs Cisco, pare-feu Fortigate, GLPI &amp; OCS Inventory.</p></div>
+        <div class="step"><h4>Réalisation</h4><div>
+          <ul class="dots">
+            <li>Maquetting et adressage IP complet de l'entreprise</li>
+            <li>Configuration du serveur Active Directory et des stratégies de groupe (GPO)</li>
+            <li>Installation de GLPI pour la centralisation du support informatique et la gestion d'incidents</li>
+          </ul>
+          <p class="callout"><b>Difficulté :</b> remontée automatique de l'inventaire à travers les sous-réseaux et VLANs. <b>Solution :</b> configuration des agents GLPI/OCS et routage inter-VLANs.</p>
+        </div></div>
+        <div class="step"><h4>Résultat</h4><p>Infrastructure opérationnelle, gestion centralisée des utilisateurs et plateforme de ticketing fonctionnelle.</p></div>
+      </div>
+
+      <p class="label">Aperçu visuel</p>
+      <div class="grid g3">
+        <div class="placeholder"><div><i data-lucide="network"></i>Schéma réseau &amp; VLANs<br>à ajouter</div></div>
+        <div class="placeholder"><div><i data-lucide="users"></i>Capture Active Directory / GPO<br>à ajouter</div></div>
+        <div class="placeholder"><div><i data-lucide="ticket"></i>Capture GLPI (tickets / inventaire)<br>à ajouter</div></div>
+      </div>
+
+      <p class="label">Preuves</p>
+      <div class="proofs">
+        <span class="proof" title="Lien à ajouter" role="button" tabindex="0"><b>#1</b>Adressage &amp; VLANs</span>
+        <span class="proof" title="Lien à ajouter" role="button" tabindex="0"><b>#2</b>Active Directory &amp; GPO</span>
+        <span class="proof" title="Lien à ajouter" role="button" tabindex="0"><b>#3</b>Interconnexion Cisco</span>
+        <span class="proof" title="Lien à ajouter" role="button" tabindex="0"><b>#4</b>GLPI - Installation</span>
+        <span class="proof" title="Lien à ajouter" role="button" tabindex="0"><b>#5</b>GLPI - Tickets</span>
+        <span class="proof" title="Lien à ajouter" role="button" tabindex="0"><b>#6</b>GLPI - Inventaire</span>
+        <span class="proof" title="Lien à ajouter" role="button" tabindex="0"><b>#7</b>Sauvegardes</span>
+      </div>
+      <p class="mt-2 small" style="color:var(--faint)">Boutons prêts à recevoir un lien (capture, document ou export) : ajoute un href sur chaque preuve.</p>
+    </article>
+
+    <!-- Ateliers A1 à A4 -->
+    <div class="sub-head reveal">
+      <span class="kicker">projet BIOPIC · ateliers professionnels</span>
+      <h3>Les 4 ateliers professionnels (A1 à A4)</h3>
+      <p>Chaque atelier détaille un pan de l'infrastructure globale de BIOPIC.</p>
+    </div>
+    <div class="grid g2">
+      <article class="card hover atelier reveal">
+        <div class="row"><div class="badge" style="background:linear-gradient(135deg,#7dd3fc,#38bdf8)">A1</div><div><span class="eyebrow">Atelier professionnel 1 · BIOPIC</span><h3>Projet Active Directory</h3></div></div>
+        <p class="mt-3">Déploiement du serveur de domaine, gestion des utilisateurs, groupes, GPO et droits d'accès.</p>
+        <ul class="ticks mt-2">
+          <li>Serveur de domaine Windows Server (Active Directory, DNS, DHCP)</li>
+          <li>Création et gestion des utilisateurs et des groupes</li>
+          <li>Stratégies de groupe (GPO) et droits d'accès aux ressources</li>
+        </ul>
+        <div class="chips"><span class="chip">Windows Server</span><span class="chip">Active Directory</span><span class="chip">GPO</span><span class="chip">DNS</span><span class="chip">DHCP</span></div>
+      </article>
+      <article class="card hover atelier reveal">
+        <div class="row"><div class="badge" style="background:linear-gradient(135deg,#fdba74,#fb923c)">A2</div><div><span class="eyebrow">Atelier professionnel 2 · BIOPIC</span><h3>Projet GLPI &amp; Ticketing</h3></div></div>
+        <p class="mt-3">Gestion de parc informatique, inventaire automatisé et solution de gestion des tickets d'assistance.</p>
+        <ul class="ticks mt-2">
+          <li>Installation de GLPI pour centraliser le support informatique</li>
+          <li>Inventaire automatisé via les agents GLPI / OCS Inventory, à travers les sous-réseaux et VLANs</li>
+          <li>Suivi des tickets et gestion des incidents</li>
+        </ul>
+        <div class="chips"><span class="chip">GLPI</span><span class="chip">OCS Inventory</span><span class="chip">Ticketing</span><span class="chip">Inventaire</span></div>
+      </article>
+      <article class="card hover atelier reveal">
+        <div class="row"><div class="badge" style="background:linear-gradient(135deg,#6ee7b7,#34d399)">A3</div><div><span class="eyebrow">Atelier professionnel 3 · BIOPIC</span><h3>Projet Cybersécurité &amp; Hardening</h3></div></div>
+        <p class="mt-3">Sécurisation de l'infrastructure, audit des accès, gestion des privilèges et règles de sécurité.</p>
+        <ul class="ticks mt-2">
+          <li>Durcissement (hardening) des systèmes et de l'infrastructure</li>
+          <li>Audit des accès et gestion des privilèges</li>
+          <li>Règles de sécurité et filtrage par pare-feu Fortigate</li>
+        </ul>
+        <div class="chips"><span class="chip">Hardening</span><span class="chip">Audit des accès</span><span class="chip">Privilèges</span><span class="chip">Fortigate</span></div>
+      </article>
+      <article class="card hover atelier reveal">
+        <div class="row"><div class="badge" style="background:linear-gradient(135deg,#c4b5fd,#a78bfa)">A4</div><div><span class="eyebrow">Atelier professionnel 4 · BIOPIC</span><h3>Projet Infrastructure Réseau Cisco</h3></div></div>
+        <p class="mt-3">Architecture réseau, plan d'adressage IP, configuration des switchs/routeurs et VLANs.</p>
+        <ul class="ticks mt-2">
+          <li>Architecture réseau et plan d'adressage IP complet</li>
+          <li>Segmentation par VLANs (Administration, Production, R&amp;D, Serveurs)</li>
+          <li>Configuration des switchs/routeurs Cisco et routage inter-VLANs</li>
+        </ul>
+        <div class="chips"><span class="chip">Cisco</span><span class="chip">VLANs</span><span class="chip">Adressage IP</span><span class="chip">Routage</span></div>
+      </article>
+    </div>
+
+    <!-- Dossier Proxmox -->
+    <div class="sub-head reveal">
+      <span class="kicker">dossier proxmox ve</span>
+      <h3>Réalisations sous Proxmox VE</h3>
+      <p>Deux travaux pratiques menés sur l'hyperviseur Proxmox VE (nœud M2L) : une maquette réseau LAN, WAN &amp; DMZ avec pfSense, puis le déploiement d'un serveur GLPI pour la Maison des Ligues de Lorraine.</p>
+    </div>
+
+    <!-- TP 1 -->
+    <article id="proxmox" class="card glow feature reveal">
+      <div class="split" style="grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(20px,4vw,40px)">
+        <div>
+          <span class="eyebrow">TP 1 · Réseau &amp; sécurité</span>
+          <h3>Proxmox VE — Architecture LAN, WAN &amp; DMZ avec pfSense</h3>
+          <p class="mt-3">Mise en place d'une maquette d'infrastructure virtualisée sous Proxmox VE comprenant un pare-feu pfSense à 3 interfaces (WAN, LAN, DMZ). Depuis un client Windows du LAN, j'administre le pare-feu, je configure la DMZ et je vérifie le bon fonctionnement du serveur web isolé.</p>
+          <p class="mt-2 small" style="color:var(--faint)">TP réalisé en binôme · BTS SIO option SISR · rapport complet avec schéma Draw.io et captures d'écran</p>
+          <div class="chips mt-3">
+            <span class="chip c"><span class="bi bi-proxmox"></span>Proxmox VE</span><span class="chip c"><span class="bi bi-pfsense"></span>pfSense</span><span class="chip c"><span class="bi bi-debian"></span>Debian</span><span class="chip c"><span class="bi bi-windows"></span>Windows 10</span><span class="chip">NAT</span><span class="chip">DMZ</span><span class="chip">DHCP</span><span class="chip c"><span class="bi bi-apache"></span>Apache2</span>
+          </div>
+        </div>
+
+        <!-- Schéma logique -->
+        <div class="netmap" role="img" aria-label="Schéma logique : le WAN (vmbr0, DHCP) arrive sur le pare-feu pfSense FW-Theo, qui dessert le LAN vmbr1 192.168.10.0/24 avec CLI-Theo sous Windows 10, et la DMZ vmbr2 10.0.0.0/24 avec SRV-WEB-THEO et web2-theo.">
+          <p class="ttl">Schéma logique de la maquette</p>
+          <div class="node wan">WAN · vmbr0 · DHCP</div>
+          <div class="wire"></div>
+          <div class="node fw"><b><span class="bi bi-pfsense"></span>FW-Theo · pfSense</b><small style="color:rgba(255,255,255,.75)">3 interfaces · NAT · DHCP LAN · filtrage</small></div>
+          <div class="wire"></div>
+          <div class="fork"><i></i><i></i></div>
+          <div class="grid g2" style="gap:12px;grid-template-columns:1fr 1fr">
+            <div class="node lan"><span class="z">LAN · vmbr1</span><small>192.168.10.0/24</small><b style="display:block;margin-top:6px">CLI-Theo</b><small>Windows 10</small></div>
+            <div class="node dmz"><span class="z">DMZ · vmbr2</span><small>10.0.0.0/24</small><b style="display:block;margin-top:6px">SRV-WEB-THEO</b><small>+ web2-theo</small></div>
+          </div>
+        </div>
+      </div>
+
+      <p class="label">Réalisations et caractéristiques techniques</p>
+      <div class="grid g2">
+        <div class="card flat">
+          <div class="row" style="gap:10px"><i data-lucide="network" style="width:18px;color:var(--cyan)"></i><h4>Architecture &amp; Réseau</h4></div>
+          <ul class="dots mt-2 small">
+            <li><code>vmbr0</code> : WAN, relié à la carte physique du nœud, adresse obtenue en DHCP (10.74.1.24/22).</li>
+            <li><code>vmbr1</code> : LAN <strong>192.168.10.0/24</strong>, bridge créé sans port physique.</li>
+            <li><code>vmbr2</code> : DMZ <strong>10.0.0.0/24</strong>, bridge créé sans port physique.</li>
+            <li>Bridges vérifiés dans l'onglet System &gt; Network du nœud Proxmox (M2L).</li>
+          </ul>
+        </div>
+        <div class="card flat">
+          <div class="row" style="gap:10px"><i data-lucide="brick-wall" style="width:18px;color:var(--warm)"></i><h4>Pare-feu pfSense (FW-Theo)</h4></div>
+          <ul class="dots mt-2 small">
+            <li>VM pfSense CE 2.6.0 : 2 cœurs, 2 Go de RAM, disque de 20 Go.</li>
+            <li>3 interfaces : <strong>WAN</strong> en DHCP, <strong>LAN</strong> 192.168.10.1/24 avec serveur DHCP de .100 à .150, <strong>OPT1</strong> activée et renommée DMZ (10.0.0.1/24).</li>
+            <li>Nom d'hôte FW-Theo, administré depuis le client via l'interface web sur https://192.168.10.1.</li>
+          </ul>
+        </div>
+        <div class="card flat">
+          <div class="row" style="gap:10px"><i data-lucide="monitor-cog" style="width:18px;color:var(--green)"></i><h4>VMs déployées</h4></div>
+          <ul class="dots mt-2 small">
+            <li><code>CLI-Theo</code> : client Windows 10 (22H2) sur vmbr1, IP en DHCP <strong>192.168.10.100</strong>.</li>
+            <li><code>SRV-WEB-THEO</code> : serveur web principal Debian / Apache2 sur vmbr2, IP fixe <strong>10.0.0.10</strong>, page d'accueil personnalisée testée depuis le client.</li>
+            <li><code>web2-theo</code> (bonus) : second serveur web Debian sur vmbr2, IP fixe <strong>10.0.0.11</strong>.</li>
+          </ul>
+        </div>
+        <div class="card flat">
+          <div class="row" style="gap:10px"><i data-lucide="shield-check" style="width:18px;color:var(--violet)"></i><h4>Sécurité &amp; Filtrage</h4></div>
+          <ul class="dots mt-2 small">
+            <li>Règles de filtrage sur l'interface DMZ : autorisation vers le serveur web, puis blocage des autres accès du LAN vers la DMZ (ordre des règles pris en compte).</li>
+            <li>Redirection de port (NAT) vers le serveur web 10.0.0.10, complétée par la règle de filtrage qui autorise le flux.</li>
+            <li>Isolation de la DMZ par rapport au LAN : un serveur web compromis ne donne pas accès aux postes du LAN.</li>
+            <li>Option « Block private networks » décochée sur le WAN en laboratoire (réseau en adresses privées), à activer en production.</li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="label">Plan d'adressage de la maquette</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Machine</th><th>Bridge</th><th>Adresse IP</th><th>Passerelle</th><th>Remarque</th></tr></thead>
+          <tbody>
+            <tr><td>FW-Theo (WAN)</td><td>vmbr0</td><td>10.74.1.24/22</td><td>Fournie par l'atelier</td><td>Adresse obtenue en DHCP</td></tr>
+            <tr><td>FW-Theo (LAN)</td><td>vmbr1</td><td>192.168.10.1/24</td><td>—</td><td>DHCP de .100 à .150</td></tr>
+            <tr><td>FW-Theo (DMZ)</td><td>vmbr2</td><td>10.0.0.1/24</td><td>—</td><td>Interface OPT1 renommée DMZ</td></tr>
+            <tr><td>CLI-Theo</td><td>vmbr1</td><td>DHCP (192.168.10.100)</td><td>192.168.10.1</td><td>Windows 10</td></tr>
+            <tr><td>SRV-WEB-THEO</td><td>vmbr2</td><td>10.0.0.10/24</td><td>10.0.0.1</td><td>Debian · Apache2</td></tr>
+            <tr><td>web2-theo (bonus)</td><td>vmbr2</td><td>10.0.0.11/24</td><td>10.0.0.1</td><td>Debian</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="doc">
+        <div class="row-top">
+          <div class="file"><i data-lucide="file-text"></i></div>
+          <div><small>Rapport de TP · PDF</small><h5>Atelier LAN, WAN &amp; DMZ sur Proxmox VE</h5><p>Rapport complet : schéma d'architecture, plan d'adressage, captures de chaque étape et questions de compréhension.</p></div>
+        </div>
+        <a href="Rapport_TP_Proxmox_Theo_Bricet.pdf" target="_blank" rel="noopener noreferrer" aria-label="Consulter le rapport de TP Proxmox (PDF)" class="btn btn-primary">Consulter le document <i data-lucide="external-link"></i></a>
+      </div>
+    </article>
+
+    <!-- TP 2 -->
+    <article id="glpi-m2l" class="card glow feature mt-3 reveal">
+      <div style="max-width:820px">
+        <span class="eyebrow">TP 2 · Gestion de parc &amp; helpdesk · Maison des Ligues de Lorraine (M2L)</span>
+        <h3>Déploiement et Administration GLPI sur Proxmox VE (M2L)</h3>
+        <p class="mt-3">Création et configuration d'une VM Debian 13 sous Proxmox VE, installation de la pile LAMP, déploiement de GLPI, gestion de l'inventaire (GLPI Agent), configuration du Helpdesk et sauvegarde SQL.</p>
+        <p class="mt-2 small" style="color:var(--faint)">TP réalisé en binôme · BTS SIO option SISR · 8 missions validées le 14/10/2026</p>
+        <div class="chips mt-3">
+          <span class="chip c"><span class="bi bi-proxmox"></span>Proxmox VE</span><span class="chip">Virtualisation</span><span class="chip c"><span class="bi bi-debian"></span>Debian</span><span class="chip c">GLPI</span><span class="chip c"><span class="bi bi-mariadb"></span>LAMP</span><span class="chip">Administration Réseau</span>
+        </div>
+      </div>
+
+      <p class="label">Réalisations clés</p>
+      <div class="grid g2">
+        <div class="card flat">
+          <div class="row" style="gap:10px"><i data-lucide="database" style="width:18px;color:var(--cyan)"></i><h4>VM Debian &amp; pile LAMP</h4></div>
+          <ul class="dots mt-2 small">
+            <li>VM <code>M2L-GLPI</code> sur le nœud Proxmox : Debian 13.7, 2 vCPU, 3,41 Go de RAM, disque de 32 Go, installation minimale sans interface graphique (serveur SSH).</li>
+            <li>Pile LAMP : Apache2, <strong>PHP 8.4.26</strong> et <strong>MariaDB 11.8.6</strong>.</li>
+            <li>Base <code>glpi</code> et utilisateur dédié <code>glpiapp</code> limité à <code>localhost</code>.</li>
+          </ul>
+        </div>
+        <div class="card flat">
+          <div class="row" style="gap:10px"><i data-lucide="shield-check" style="width:18px;color:var(--violet)"></i><h4>Déploiement &amp; sécurisation de GLPI</h4></div>
+          <ul class="dots mt-2 small">
+            <li>Installation via l'assistant web, accessible par le nom local <code>m2l.test</code>, après vérification des prérequis PHP.</li>
+            <li>Correction des 3 alertes de sécurité : mots de passe par défaut, suppression de <code>install/install.php</code> et activation de <code>session.cookie_httponly</code>.</li>
+          </ul>
+        </div>
+        <div class="card flat">
+          <div class="row" style="gap:10px"><i data-lucide="boxes" style="width:18px;color:var(--green)"></i><h4>Comptes, inventaire &amp; GLPI Agent</h4></div>
+          <ul class="dots mt-2 small">
+            <li>Lieux, groupes et profils : technicien (TE) et utilisateur Self-Service (US).</li>
+            <li>Inventaire manuel nommé <code>M2L-xxx-001</code> : 4 PC, 1 serveur, 2 écrans, 1 imprimante.</li>
+            <li><strong>GLPI Agent 1.21</strong> sur le poste Windows 10 : remontée automatique du matériel, des disques et de 127 logiciels.</li>
+          </ul>
+        </div>
+        <div class="card flat">
+          <div class="row" style="gap:10px"><i data-lucide="life-buoy" style="width:18px;color:var(--warm)"></i><h4>Helpdesk &amp; sauvegarde SQL</h4></div>
+          <ul class="dots mt-2 small">
+            <li>5 tickets créés ; cycle complet sur le ticket n°2 (imprimante) : prise en charge, intervention, résolution, validation.</li>
+            <li>Règle d'affectation automatique <code>auto-affectation impression</code> vers le groupe « Support informatique ».</li>
+            <li>Sauvegarde de la base avec <code>mysqldump</code> (fichier de 899 Ko vérifié avec <code>ls -lh</code>).</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="grid g2 mt-3">
+        <div class="callout" style="margin:0;padding:20px">
+          <div class="row" style="gap:10px"><i data-lucide="bug" style="width:18px;color:var(--warm)"></i><h4 style="font-family:var(--f-display);color:var(--text)">Un incident diagnostiqué</h4></div>
+          <p class="mt-1 small">Le ping de la VM Debian vers le poste Windows (10.74.0.65) affichait 100&nbsp;% de perte. Cause identifiée : le pare-feu Windows bloquait l'ICMP entrant. Après sa désactivation par <code>netsh advfirewall</code>, le ping repasse à 0&nbsp;% de perte (environ 1,2&nbsp;ms).</p>
+        </div>
+        <div class="card flat" style="padding:20px">
+          <div class="row" style="gap:10px"><i data-lucide="trending-up" style="width:18px;color:var(--green)"></i><h4>Pistes d'amélioration</h4></div>
+          <p class="mt-1 small">Passer GLPI en HTTPS, réactiver de façon ciblée le pare-feu du poste client, interfacer GLPI avec l'annuaire LDAP et planifier automatiquement les sauvegardes SQL.</p>
+        </div>
+      </div>
+
+      <div class="doc">
+        <div class="row-top">
+          <div class="file"><i data-lucide="file-text"></i></div>
+          <div><small>Rapport de TP · PDF</small><h5>Atelier GLPI — Déployer et administrer GLPI</h5><p>Rapport de 20 pages : plan d'adressage, installation de la pile LAMP et de GLPI, inventaire manuel et automatique, tickets, sauvegarde, tableau de compétences et analyse des risques.</p></div>
+        </div>
+        <a href="Rapport_TP_GLPI_Theo_Bricet.pdf" target="_blank" rel="noopener noreferrer" aria-label="Consulter le rapport de TP GLPI (PDF)" class="btn btn-primary">Consulter le document <i data-lucide="external-link"></i></a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ================= STAGE ================= -->
+<section id="stage">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">05 · réalisations en entreprise</span>
+      <h2 class="sec-title">Missions de stage à la <em>DEAL &amp; DMSOI</em></h2>
+      <p class="lead">Trois missions réelles menées durant mon stage de deux mois à la DEAL et à la DMSOI (La Réunion), avril–juin 2026.</p>
+    </div>
+
+    <div class="stack">
+      <!-- Mission 1 -->
+      <details class="card mission reveal">
+        <summary>
+          <span class="m-num">01</span>
+          <span>
+            <span class="eyebrow">Mission 1 · Stage DEAL &amp; DMSOI</span>
+            <span class="m-title">Découverte et cartographie du réseau</span>
+            <span class="chips"><span class="chip">Draw.io</span><span class="chip"><span class="bi bi-vmware"></span>VMware ESXi</span><span class="chip"><span class="bi bi-fortinet"></span>Fortigate</span><span class="chip"><span class="bi bi-cisco"></span>Cisco</span><span class="chip">RIE</span></span>
+          </span>
+          <span class="m-toggle" aria-hidden="true"><i data-lucide="plus"></i></span>
+        </summary>
+        <div class="m-body">
+          <div class="steps" style="border-top:0;margin-top:0">
+            <div class="step"><h4>Contexte</h4><p>Avant toute action de sécurisation, il fallait comprendre l'existant : visite physique des deux salles serveurs (DEAL et DMSOI), recensement des machines et des cycles de sauvegarde en place.</p></div>
+            <div class="step"><h4>Réalisation</h4><ul class="dots">
+              <li>Audit physique des salles serveurs : refroidissement, baie de brassage, onduleurs, contrôle d'accès</li>
+              <li>Recensement des serveurs (hyperviseurs DMSOI_ESX01/02, NAS Synology, serveurs Linux EOLE) et de leur politique de sauvegarde existante</li>
+              <li>Modélisation du schéma complet sous Draw.io : virtualisation (ESX), stockage (NAS), interconnexion (switchs), sécurité (Fortigate) et tunnel RIE vers l'extérieur</li>
+            </ul></div>
+            <div class="step"><h4>Au quotidien</h4><p><strong>Tâche du quotidien associée :</strong> participation en équipe de trois à la résolution d'une boucle réseau bloquant les utilisateurs de la DEAL : pendant que mes collègues testaient les ports du switch, j'ai inspecté les locaux et localisé un câble mal rebranché dans une salle de réunion, isolé aussitôt pour rétablir le réseau.</p></div>
+            <div class="step"><h4>Résultat</h4><p>Une cartographie réseau claire et deux points faibles identifiés : absence de tableau de bord unifié des sauvegardes, et copies stockées dans le même bâtiment que les serveurs d'origine — point de départ des missions 2 et 3.</p></div>
+          </div>
+          <div class="doc">
+            <div class="row-top"><div class="file"><i data-lucide="network"></i></div><div><small>Schéma réseau · PDF</small><h5>Architecture réseau de la DMSOI</h5><p>Schéma Draw.io : Fortigate, VLAN Admin, LAN, hyperviseurs ESX, NAS Synology et lien RIE.</p></div></div>
+            <a href="Architecture_Reseau_DMSOI_Theo.drawio.pdf" target="_blank" rel="noopener noreferrer" aria-label="Consulter le schéma d'architecture réseau de la DMSOI (PDF)" class="btn btn-primary">Consulter le document <i data-lucide="external-link"></i></a>
+          </div>
+          <p class="label">Compétences BTS SIO mobilisées</p>
+          <div class="chips"><span class="chip g">Administrer les systèmes et les réseaux</span><span class="chip g">Gérer le patrimoine informatique</span><span class="chip g">Travailler en mode projet</span></div>
+        </div>
+      </details>
+
+      <!-- Mission 2 -->
+      <details class="card glow mission reveal">
+        <summary>
+          <span class="m-num" style="color:var(--green);background:rgba(52,211,153,.1);border-color:rgba(52,211,153,.3)">02</span>
+          <span>
+            <span class="eyebrow">Mission 2 · Stage DMSOI</span>
+            <span class="m-title">Élaboration du plan de sauvegarde (règle 3-2-1)</span>
+            <span class="chips"><span class="chip"><span class="bi bi-synology"></span>Synology NAS</span><span class="chip">Hyper Backup</span><span class="chip">API S3</span><span class="chip">RIE</span><span class="chip">Veeam</span></span>
+          </span>
+          <span class="m-toggle" aria-hidden="true"><i data-lucide="plus"></i></span>
+        </summary>
+        <div class="m-body">
+          <div class="steps" style="border-top:0;margin-top:0">
+            <div class="step"><h4>Contexte</h4><p>Formaliser une stratégie de protection des données de la DMSOI face à quatre risques : pannes matérielles, erreurs humaines, cybercriminalité (ransomware) et sinistres physiques — un enjeu renforcé par le climat cyclonique et l'éloignement géographique de La Réunion.</p></div>
+            <div class="step"><h4>Réalisation</h4><ul class="dots">
+              <li>Audit serveur par serveur des sauvegardes existantes (tableau de suivi) : mise en évidence d'une base de données non sauvegardée (SRV-GRR) et de deux hyperviseurs sans plan de secours propre</li>
+              <li>Définition de la cible 3-2-1 : 3 copies, 2 supports (NAS local + réplication entre DMSOI_ESX01 et DMSOI_ESX02), 1 site extérieur via le cloud souverain B3</li>
+              <li>Conception du mécanisme d'externalisation chiffrée : NAS Synology en passerelle vers B3 (DNUM) par API S3, en transitant uniquement par le RIE, jamais sur l'internet public</li>
+              <li>Définition des cycles de rétention : archives courantes (30 j – 3 mois), intermédiaires (6 mois – 2 ans), longue durée B3 (2 ans max)</li>
+            </ul></div>
+            <div class="step"><h4>Règle 3-2-1</h4><div class="grid g3" style="gap:10px">
+              <div class="card flat" style="padding:16px;text-align:center"><b style="font-family:var(--f-display);font-size:2rem;color:var(--cyan)">3</b><p class="small">copies</p></div>
+              <div class="card flat" style="padding:16px;text-align:center"><b style="font-family:var(--f-display);font-size:2rem;color:var(--green)">2</b><p class="small">supports</p></div>
+              <div class="card flat" style="padding:16px;text-align:center"><b style="font-family:var(--f-display);font-size:2rem;color:var(--warm)">1</b><p class="small">site extérieur</p></div>
+            </div></div>
+            <div class="step"><h4>Résultat</h4><p>Un plan de sauvegarde documenté et une matrice des périmètres (LAN, VLAN Admin, matériel actif) avec cible principale et cible hors-site pour chaque segment — feuille de route validée par mon maître de stage, en cours de déploiement au-delà de mon stage.</p></div>
+          </div>
+          <div class="doc">
+            <div class="row-top"><div class="file"><i data-lucide="file-text"></i></div><div><small>Plan de sauvegarde · PDF</small><h5>Plan de sauvegarde de la DMSOI</h5><p>Risques couverts, règle 3-2-1, externalisation B3, politique de rétention et matrice des périmètres.</p></div></div>
+            <a href="Plan_de_sauvegarde_DMSOI.pdf" target="_blank" rel="noopener noreferrer" aria-label="Consulter le plan de sauvegarde de la DMSOI (PDF)" class="btn btn-primary">Consulter le document <i data-lucide="external-link"></i></a>
+          </div>
+          <div class="doc" style="margin-top:12px">
+            <div class="row-top"><div class="file"><i data-lucide="table"></i></div><div><small>Tableau de suivi · PDF</small><h5>Tableau récapitulatif des sauvegardes</h5><p>Audit serveur par serveur : lieu, fréquence, profondeur et vérification des sauvegardes existantes.</p></div></div>
+            <a href="Plan_de_sauvegarde_DMSOI_Tableau.pdf" target="_blank" rel="noopener noreferrer" aria-label="Consulter le tableau récapitulatif des sauvegardes (PDF)" class="btn btn-primary">Consulter le document <i data-lucide="external-link"></i></a>
+          </div>
+          <p class="label">Compétences BTS SIO mobilisées</p>
+          <div class="chips"><span class="chip g">Assurer la continuité de service</span><span class="chip g">Protéger les données</span><span class="chip g">Mettre en œuvre une politique de sécurité</span></div>
+        </div>
+      </details>
+
+      <!-- Mission 3 -->
+      <details class="card mission reveal">
+        <summary>
+          <span class="m-num" style="color:var(--violet);background:rgba(167,139,250,.1);border-color:rgba(167,139,250,.3)">03</span>
+          <span>
+            <span class="eyebrow">Mission 3 · Stage DEAL</span>
+            <span class="m-title">Virtualisation et déploiement d'un serveur DHCP sur NAS Synology</span>
+            <span class="chips"><span class="chip"><span class="bi bi-windows"></span>Windows Server 2016</span><span class="chip">DHCP</span><span class="chip"><span class="bi bi-synology"></span>Synology VMM</span><span class="chip"><span class="bi bi-ubuntu"></span>Linux (Lubuntu)</span><span class="chip">Snapshots</span></span>
+          </span>
+          <span class="m-toggle" aria-hidden="true"><i data-lucide="plus"></i></span>
+        </summary>
+        <div class="m-body">
+          <div class="steps" style="border-top:0;margin-top:0">
+            <div class="step"><h4>Contexte</h4><p>Créer une maquette réseau virtuelle complète pour tester un serveur DHCP sans perturber le réseau réel de l'entreprise, sur le NAS Synology de la DEAL.</p></div>
+            <div class="step"><h4>Réalisation</h4><ul class="dots">
+              <li>Préparation du NAS (Synology Assistant, dossier partagé dédié) et activation de Virtual Machine Manager</li>
+              <li>Déploiement d'une VM Windows Server 2016, IP fixe (192.168.10.10), installation et configuration du rôle DHCP avec l'étendue LAN-DHCP (192.168.10.192 – .254)</li>
+              <li>Ajout d'un client Linux et validation par <code>ip a</code> et un test de ping bout en bout</li>
+              <li>Mise en place d'une sauvegarde automatique quotidienne par snapshots via l'hyperviseur</li>
+            </ul></div>
+            <div class="step"><h4>Incident &amp; solution</h4><p class="callout" style="margin:0">Au premier démarrage, la carte réseau du serveur s'est connectée par défaut au commutateur principal du NAS, relié au réseau réel de la DEAL : mon serveur de test a distribué de mauvaises adresses IP et coupé l'accès internet de plusieurs agents. Mon maître de stage a désactivé l'étendue en urgence, puis m'a laissé mener seul l'investigation. En analysant les journaux et les commutateurs virtuels, j'ai identifié l'absence d'isolation réseau et créé un vSwitch dédié en mode <em>Privé</em> (<code>Reseau-Prive-Test</code>), sur lequel j'ai rebranché mon serveur et mon client avant de réactiver le service en toute sécurité.</p></div>
+            <div class="step"><h4>Résultat</h4><p>Infrastructure de test fonctionnelle, hermétique et sauvegardée automatiquement — et une méthode d'isolation systématique que j'applique désormais à toute nouvelle maquette avant son premier démarrage.</p></div>
+          </div>
+          <div class="doc">
+            <div class="row-top"><div class="file"><i data-lucide="file-text"></i></div><div><small>Compte rendu · PDF</small><h5>Compte rendu : DHCP sur NAS Synology</h5><p>Déploiement pas à pas : Windows Server 2016 et DHCP, incident réseau, client Linux et plan de snapshots.</p></div></div>
+            <a href="Compte_rendu_Assistant_Synology.pdf" target="_blank" rel="noopener noreferrer" aria-label="Consulter le compte rendu Synology et DHCP (PDF)" class="btn btn-primary">Consulter le document <i data-lucide="external-link"></i></a>
+          </div>
+          <p class="label">Compétences BTS SIO mobilisées</p>
+          <div class="chips"><span class="chip g">Installer, tester et déployer</span><span class="chip g">Répondre aux incidents</span><span class="chip g">Exploiter, dépanner</span></div>
+        </div>
+      </details>
+    </div>
+
+    <!-- Compétences clés du stage -->
+    <div class="sub-head reveal"><h3>Compétences clés du stage</h3></div>
+    <div class="grid g3">
+      <div class="card hover reveal"><div class="ico green"><i data-lucide="hard-drive"></i></div><h3 class="mt-3" style="font-size:1.1rem">Sauvegarde &amp; Résilience</h3><p class="mt-1">Plan de résilience global, automatisation des sauvegardes chiffrées NAS Synology vers stockage S3 (DNUM) via le réseau RIE.</p></div>
+      <div class="card hover reveal"><div class="ico"><i data-lucide="server"></i></div><h3 class="mt-3" style="font-size:1.1rem">Virtualisation &amp; Réplication</h3><p class="mt-1">Réplication de VM critiques (Fichiers, GRR, Géomatique) sur hyperviseurs VMware ESXi.</p></div>
+      <div class="card hover reveal"><div class="ico violet"><i data-lucide="shield-check"></i></div><h3 class="mt-3" style="font-size:1.1rem">Sécurité Réseau &amp; Maquetting</h3><p class="mt-1">Cartographie LAN/WAN, VLANs, pare-feu Fortigate, switchs Cisco et bulle de test isolée (DHCP, Windows Server).</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CERTIFICATIONS & ÉPREUVES ================= -->
+<section id="certifications">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">06 · certifications</span>
+      <h2 class="sec-title">Certifications &amp; <em>badges</em></h2>
+      <p class="lead">Les certifications et badges qui attestent de mes compétences en systèmes, réseaux, cybersécurité et protection des données.</p>
+    </div>
+    <div class="grid g2">
+      <article class="card hover cert reveal">
+        <div class="row" style="justify-content:space-between">
+          <div class="seal" style="background:linear-gradient(135deg,#6ee7b7,#10b981);color:#34d399"><i data-lucide="award" style="color:#04121f"></i></div>
+          <span class="chip g">Cybersécurité</span>
+        </div>
+        <h3 class="mt-4">SecNumAcadémie</h3>
+        <p class="org">ANSSI</p>
+        <p class="mt-2">Sensibilisation à la sécurité des systèmes d'information.</p>
+        <div class="mt-4"><a href="Attestation_ANSSI.pdf" target="_blank" rel="noopener noreferrer" aria-label="Consulter l'attestation SecNumAcadémie ANSSI (PDF)" class="btn btn-primary btn-sm">Consulter le document <i data-lucide="external-link"></i></a></div>
+      </article>
+      <article class="card hover cert reveal">
+        <div class="row" style="justify-content:space-between">
+          <div class="seal" style="background:linear-gradient(135deg,#7dd3fc,#3b82f6);color:#38bdf8"><i data-lucide="award" style="color:#04121f"></i></div>
+          <span class="chip c">Conformité</span>
+        </div>
+        <h3 class="mt-4">Atelier RGPD</h3>
+        <p class="org" style="color:var(--cyan)">CNIL</p>
+        <p class="mt-2">Maîtrise de la protection des données personnelles.</p>
+        <div class="mt-4"><a href="CNIL_CERTIF.pdf" target="_blank" rel="noopener noreferrer" aria-label="Consulter l'attestation Atelier RGPD CNIL (PDF)" class="btn btn-primary btn-sm">Consulter le document <i data-lucide="external-link"></i></a></div>
+      </article>
+    </div>
+
+    <!-- Épreuves E5 & E6 -->
+    <div class="sub-head reveal" id="epreuves">
+      <span class="kicker">épreuves</span>
+      <h3>Épreuves E5 &amp; E6</h3>
+      <p>Les documents officiels de l'examen : le tableau de synthèse pour l'épreuve E5 et les fiches de situation pour l'épreuve E6.</p>
+    </div>
+    <article class="card glow feature reveal">
+      <div class="doc" style="margin:0;border:0;background:none;padding:0">
+        <div class="row-top">
+          <div class="ico big"><i data-lucide="file-spreadsheet"></i></div>
+          <div>
+            <span class="eyebrow">Épreuve E5 · Support et mise à disposition de services</span>
+            <h3>Tableau de synthèse E5</h3>
+            <p class="mt-1">Tableau de synthèse des réalisations professionnelles et des compétences du référentiel mobilisées pour l'épreuve E5.</p>
+          </div>
+        </div>
+        <a href="Tableau_Synthese_E5_Theo_Bricet.pdf" target="_blank" rel="noopener noreferrer" aria-label="Consulter le tableau de synthèse E5 (PDF)" class="btn btn-primary">Consulter le document <i data-lucide="external-link"></i></a>
+      </div>
+    </article>
+
+    <p class="label" style="margin-top:36px">Épreuve E6 · Administration des systèmes et réseaux — Fiches de situation</p>
+    <div class="grid g2">
+      <article class="card hover reveal">
+        <div class="row"><div class="ico violet"><i data-lucide="network"></i></div><div><span class="eyebrow">Épreuve E6 · Fiche de situation 1</span><h3>Fiche de situation 1 : Réseau</h3></div></div>
+        <p class="mt-3">Situation professionnelle du domaine réseau, présentée pour l'épreuve E6.</p>
+        <div class="mt-4"><span title="Lien à ajouter" role="button" tabindex="0" class="btn btn-ghost btn-sm disabled"><i data-lucide="clock"></i>Consulter la fiche · lien à ajouter</span></div>
+      </article>
+      <article class="card hover reveal">
+        <div class="row"><div class="ico green"><i data-lucide="server"></i></div><div><span class="eyebrow">Épreuve E6 · Fiche de situation 2</span><h3>Fiche de situation 2 : Système</h3></div></div>
+        <p class="mt-3">Situation professionnelle du domaine système, présentée pour l'épreuve E6.</p>
+        <div class="mt-4"><span title="Lien à ajouter" role="button" tabindex="0" class="btn btn-ghost btn-sm disabled"><i data-lucide="clock"></i>Consulter la fiche · lien à ajouter</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= VEILLE ================= -->
+<section id="veille">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">07 · veille technologique</span>
+      <h2 class="sec-title">Veille <em>technologique</em></h2>
+      <p class="lead">Je me tiens informé sur la protection des données, pour mieux comprendre les risques et les bons réflexes à adopter.</p>
+    </div>
+
+    <div class="card glow feature reveal">
+      <div class="split" style="gap:clamp(20px,4vw,48px)">
+        <div>
+          <span class="eyebrow">Mon sujet</span>
+          <p style="font-family:var(--f-display);font-size:clamp(1.25rem,2.4vw,1.6rem);line-height:1.35;color:var(--text)">La sécurité des données, l'hygiène informatique au quotidien et le RGPD.</p>
+        </div>
+        <div>
+          <span class="eyebrow" style="color:var(--green)">Ma problématique</span>
+          <p style="font-family:var(--f-display);font-size:clamp(1.25rem,2.4vw,1.6rem);line-height:1.35;color:var(--text)">Comment mieux protéger les accès et éviter les fuites de données, tout en sensibilisant les utilisateurs&nbsp;?</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="sub-head reveal"><h3>Mes sources principales</h3></div>
+    <div class="grid g4">
+      <article class="card hover source reveal">
+        <div class="ico"><i data-lucide="shield-alert"></i></div>
+        <h4 class="mt-3">ANSSI &amp; CERT-FR</h4>
+        <p class="mt-1 small">Conseils d'hygiène informatique et alertes de sécurité.</p>
+        <a class="link" href="https://www.cert.ssi.gouv.fr/" target="_blank" rel="noopener noreferrer"><i data-lucide="external-link"></i>cert.ssi.gouv.fr</a>
+      </article>
+      <article class="card hover source reveal">
+        <div class="ico green"><i data-lucide="scale"></i></div>
+        <h4 class="mt-3">CNIL</h4>
+        <p class="mt-1 small">Règles sur la protection des données et le RGPD.</p>
+        <a class="link" href="https://www.cnil.fr/" target="_blank" rel="noopener noreferrer"><i data-lucide="external-link"></i>cnil.fr</a>
+      </article>
+      <article class="card hover source reveal">
+        <div class="ico violet"><i data-lucide="book-marked"></i></div>
+        <h4 class="mt-3">IT-Connect</h4>
+        <p class="mt-1 small">Tutos et articles pratiques sur l'informatique.</p>
+        <a class="link" href="https://www.it-connect.fr/" target="_blank" rel="noopener noreferrer"><i data-lucide="external-link"></i>it-connect.fr</a>
+      </article>
+      <article class="card hover source reveal">
+        <div class="ico warm"><i data-lucide="newspaper"></i></div>
+        <h4 class="mt-3">Le Monde Informatique</h4>
+        <p class="mt-1 small">Actualités générales sur les fuites de données et la sécurité.</p>
+        <a class="link" href="https://www.lemondeinformatique.fr/" target="_blank" rel="noopener noreferrer"><i data-lucide="external-link"></i>lemondeinformatique.fr</a>
+      </article>
+    </div>
+
+    <div class="grid g2 mt-5">
+      <div class="reveal">
+        <h3 style="font-family:var(--f-display);font-size:1.5rem;margin-bottom:16px">Comment je me tiens informé</h3>
+        <div class="card">
+          <p>Je lis des articles et je suis l'actualité grâce aux flux RSS (Feedly) et aux alertes Google. Je prends des notes sur les sujets importants.</p>
+          <div class="chips mt-3">
+            <span class="tool"><i data-lucide="book-open"></i>Lecture d'articles</span>
+            <span class="tool"><i data-lucide="rss"></i>Flux RSS (Feedly)</span>
+            <span class="tool"><i data-lucide="bell-ring"></i>Alertes Google</span>
+            <span class="tool"><i data-lucide="notebook-pen"></i>Prise de notes</span>
+          </div>
+        </div>
+      </div>
+      <div class="reveal">
+        <h3 style="font-family:var(--f-display);font-size:1.5rem;margin-bottom:16px">Mon suivi pendant le BTS (2025–2027)</h3>
+        <div class="timeline" style="padding-left:34px">
+          <div class="tl-item" style="margin-bottom:12px"><div class="card" style="padding:20px">
+            <span class="year">2025–2026</span><h4 class="mt-1">Les bons réflexes au quotidien</h4>
+            <p class="mt-1 small">J'ai suivi les conseils sur les mots de passe forts, la double authentification (MFA) et la sécurité des données.</p>
+          </div></div>
+          <div class="tl-item g" style="margin-bottom:0"><div class="card" style="padding:20px">
+            <span class="year">2026–2027</span><h4 class="mt-1">Les règles de la CNIL</h4>
+            <p class="mt-1 small">Je suis l'évolution des règles de la CNIL pour protéger les données en entreprise et en télétravail.</p>
+          </div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">08 · contact</span>
+      <h2 class="sec-title">Travaillons <em>ensemble</em></h2>
+    </div>
+
+    <div class="cv-banner reveal">
+      <div class="in">
+        <div class="row-top">
+          <div class="ico big"><i data-lucide="file-user"></i></div>
+          <div>
+            <p style="font-weight:500">Mon CV à jour · PDF</p>
+            <h3>Technicien de proximité — En alternance chez JCDecaux France</h3>
+            <p class="mt-1">Parcours, compétences, certifications et projets réunis sur un seul document.</p>
+          </div>
+        </div>
+        <a href="CV_Theo_Bricet.pdf" target="_blank" rel="noopener noreferrer" aria-label="Consulter mon CV (PDF)" class="btn btn-light">Consulter le document <i data-lucide="external-link"></i></a>
+      </div>
+    </div>
+
+    <div class="grid mt-3" style="grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)" id="contact-grid">
+      <form id="form" class="card reveal">
+        <h3>Envoyer un message</h3>
+        <div class="grid g2 mt-3" style="gap:14px">
+          <div class="field"><label for="n">Nom</label><input id="n" required autocomplete="name"></div>
+          <div class="field"><label for="e">Email</label><input id="e" type="email" required autocomplete="email"></div>
+        </div>
+        <div class="field mt-2"><label for="m">Message</label><textarea id="m" rows="4" required></textarea></div>
+        <div class="row mt-3" style="flex-wrap:wrap">
+          <button class="btn btn-primary"><i data-lucide="send"></i>Envoyer le message</button>
+          <p id="ok" class="ok" role="status"><i data-lucide="circle-check"></i>Ton message a été copié — colle-le dans un e-mail à bricet.theo@orange.fr.</p>
+        </div>
+      </form>
+
+      <div class="card reveal">
+        <h3>Une question ou un échange&nbsp;?</h3>
+        <p class="mt-1">Écris-moi.</p>
+        <div class="stack mt-3">
+          <div class="contact-line" style="cursor:default"><div class="ico green"><i data-lucide="map-pin"></i></div><div><small>Localisation</small><span>Paris / Île-de-France</span></div></div>
+          <a class="contact-line" href="https://www.linkedin.com/in/th%C3%A9o-bricet/" target="_blank" rel="noopener"><div class="ico"><i data-lucide="linkedin"></i></div><div><small>Réseau pro</small><span>LinkedIn</span></div></a>
+          <button type="button" class="contact-line" onclick="window.open('mailto:bricet.theo@orange.fr', '_blank')"><div class="ico warm"><i data-lucide="mail"></i></div><div><small>E-mail</small><span>Me contacter par e-mail</span></div></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a href="#accueil" class="brand"><img src="assets/favicon.svg" alt="">Théo Bricet</a>
+        <p class="mt-2" style="max-width:340px">Étudiant passionné en informatique et réseaux, spécialisé en solutions d'infrastructures.</p>
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/th%C3%A9o-bricet/" target="_blank" rel="noopener" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+          <button type="button" onclick="window.open('mailto:bricet.theo@orange.fr', '_blank')" aria-label="Envoyer un e-mail"><i data-lucide="mail"></i></button>
+        </div>
+      </div>
+      <div>
+        <h4>Liens rapides</h4>
+        <ul>
+          <li><a href="#accueil">Accueil</a></li>
+          <li><a href="#projets">Projets &amp; Épreuves</a></li>
+          <li><a href="#stage">Stage</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li class="row" style="gap:8px"><i data-lucide="map-pin" style="width:16px;color:var(--green)"></i>Paris / Île-de-France</li>
+          <li class="row" style="gap:8px"><i data-lucide="briefcase" style="width:16px;color:var(--cyan)"></i>Statut : En alternance chez JCDecaux France — Technicien de proximité</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy"><span>© 2026 Théo Bricet. Tous droits réservés.</span><span>BTS SIO · option SISR</span></div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Revenir en haut"><i data-lucide="arrow-up"></i></button>
+
+<script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+<script src="assets/main.js"></script>
+</body>
+</html>
