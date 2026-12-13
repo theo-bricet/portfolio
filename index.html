@@ -689,6 +689,70 @@ tailwind.config = { theme: { extend: {
     </div>
   </article>
 
+  <!-- Projet 3 : Atelier Supervision Zabbix (M2L) -->
+  <article id="zabbix-m2l" class="g g-em mt-6 p-8 md:p-10">
+    <div class="md:max-w-3xl">
+      <p class="text-xs font-medium text-em">TP 3 · Supervision · BTS SIO SISR</p>
+      <h4 class="t mt-1 text-2xl md:text-3xl leading-snug">Atelier Supervision Zabbix — Maison des Ligues de Lorraine (M2L)</h4>
+      <p class="mt-3 text-sm text-soft">Mise en place d'une supervision de l'infrastructure M2L sur Proxmox VE 9.2, avec pare-feu pfSense CE et domaine <code class="rounded bg-slate-900/[0.06] px-1.5 py-0.5 font-mono text-[0.85em] text-slate-900">m2l.lan</code> (LAN / DMZ).</p>
+      <p class="mt-3 text-xs text-soft">TP réalisé en binôme · BTS SIO option SISR · début le 04/11/2026</p>
+      <div class="mt-5 flex flex-wrap gap-2"><span class="chip">Proxmox VE 9.2</span><span class="chip">pfSense CE</span><span class="chip">Zabbix 7.0 LTS</span><span class="chip">PostgreSQL</span><span class="chip">Nginx</span><span class="chip">PHP-FPM</span><span class="chip">SNMP</span><span class="chip">Active Directory</span></div>
+    </div>
+
+    <p class="mt-8 text-sm font-semibold text-slate-900">Mission &amp; réalisations</p>
+    <div class="mt-3 grid sm:grid-cols-2 gap-4">
+      <div class="rounded-2xl border border-slate-900/10 bg-white p-5 shadow-sm">
+        <h5 class="text-sm font-bold text-em">Serveur Zabbix</h5>
+        <ul class="mt-3 space-y-2 text-sm text-soft list-disc pl-5">
+          <li>Zabbix 7.0 LTS déployé sur une VM Debian 12 (<code class="rounded bg-slate-900/[0.06] px-1.5 py-0.5 font-mono text-[0.85em] text-slate-900">192.168.10.120</code>) avec PostgreSQL, Nginx et PHP-FPM.</li>
+          <li>Sécurisation de l'accès web et de la base PostgreSQL.</li>
+        </ul>
+      </div>
+      <div class="rounded-2xl border border-slate-900/10 bg-white p-5 shadow-sm">
+        <h5 class="text-sm font-bold text-em">Supervision des hôtes</h5>
+        <ul class="mt-3 space-y-2 text-sm text-soft list-disc pl-5">
+          <li>Contrôles sans agent : ICMP et HTTP.</li>
+          <li>Zabbix Agent 2 en modes passif et actif : serveur web Linux (DMZ), poste Windows 10 et contrôleur de domaine Active Directory (<code class="rounded bg-slate-900/[0.06] px-1.5 py-0.5 font-mono text-[0.85em] text-slate-900">SRV-WIN2022</code>).</li>
+        </ul>
+      </div>
+      <div class="rounded-2xl border border-slate-900/10 bg-white p-5 shadow-sm">
+        <h5 class="text-sm font-bold text-em">Supervision réseau SNMP</h5>
+        <ul class="mt-3 space-y-2 text-sm text-soft list-disc pl-5">
+          <li>Pare-feu pfSense (<code class="rounded bg-slate-900/[0.06] px-1.5 py-0.5 font-mono text-[0.85em] text-slate-900">FW-Theo</code>) supervisé en SNMPv2c.</li>
+          <li>Exploration des OID / MIB et calcul des débits LAN et WAN.</li>
+        </ul>
+      </div>
+      <div class="rounded-2xl border border-slate-900/10 bg-white p-5 shadow-sm">
+        <h5 class="text-sm font-bold text-em">Alertes, visualisation &amp; sécurité</h5>
+        <ul class="mt-3 space-y-2 text-sm text-soft list-disc pl-5">
+          <li>Déclencheurs avec hystérésis et dépendances, alertes e-mail via Postfix.</li>
+          <li>Tableaux de bord et carte réseau dynamique.</li>
+          <li>Chiffrement PSK sur la DMZ, sauvegardes <code class="rounded bg-slate-900/[0.06] px-1.5 py-0.5 font-mono text-[0.85em] text-slate-900">pg_dump</code> et de la configuration.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Carte de téléchargement du rapport Zabbix -->
+    <div class="mt-8 flex flex-col gap-5 rounded-2xl border border-slate-900/10 bg-white p-6 shadow-sm md:flex-row md:items-center md:justify-between">
+      <div class="flex items-start gap-4">
+        <div class="relative flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-blue-600 to-blue-900 text-white shadow-md ring-4 ring-white">
+          <svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>
+          <span class="absolute -bottom-2 -right-2 rounded-md bg-cu px-1.5 py-0.5 text-[10px] font-bold leading-none text-white shadow">PDF</span>
+        </div>
+        <div>
+          <p class="text-xs font-medium text-em">Compte rendu d'atelier · PDF</p>
+          <h5 class="mt-0.5 text-lg font-bold text-slate-900">Atelier Supervision Zabbix (M2L)</h5>
+          <p class="mt-1 text-sm text-soft">Rapport de 109 pages avec captures d'écran : installation, supervision, alertes, tableaux de bord, sécurisation et sauvegarde.</p>
+        </div>
+      </div>
+      <a href="Atelier_Zabbix_M2L_Theo_Raphael_.pdf" target="_blank" rel="noopener noreferrer" aria-label="Consulter le rapport de l'atelier Zabbix (PDF)"
+         class="dl-btn inline-flex shrink-0 items-center justify-center gap-2 rounded-full bg-cu px-6 py-3 font-bold text-white shadow-md transition hover:-translate-y-0.5 hover:brightness-110 hover:shadow-lg">
+        <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3h7v7M10 14 21 3M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5"/></svg>
+        Consulter le document
+      </a>
+    </div>
+  </article>
+
   <!-- RÉALISATIONS EN ENTREPRISE : STAGE DEAL & DMSOI -->
   <div class="mt-12">
     <p class="text-sm text-em font-medium">Réalisations en entreprise</p>
